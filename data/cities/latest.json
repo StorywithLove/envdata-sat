@@ -1,7 +1,7 @@
 {
-  "generated_at_utc": "2026-12-04T18:05:00Z",
-  "window_start_utc": "2026-12-03T18:05:00Z",
-  "window_end_utc": "2026-12-04T18:05:00Z",
+  "generated_at_utc": "2026-12-04T19:05:00Z",
+  "window_start_utc": "2026-12-03T19:05:00Z",
+  "window_end_utc": "2026-12-04T19:05:00Z",
   "data_lag_hours": null,
   "provider": "Open-Meteo Satellite Radiation API",
   "variable": "shortwave_radiation",
